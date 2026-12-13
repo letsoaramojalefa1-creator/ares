@@ -1,0 +1,19 @@
+{
+  "name": "Mi-Y — Career Accelerator",
+  "short_name": "Mi-Y",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "description": "Personal career and lifestyle accelerator",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
